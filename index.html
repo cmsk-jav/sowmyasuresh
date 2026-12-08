@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>S &amp; S · Sowmya &amp; Suresh Kumar’s Wedding</title>
+  <title>Sowmya &amp; Suresh Kumar · Wedding Invitation</title>
   <meta name="description" content="Join Sowmya and Suresh Kumar for their reception and wedding on 19 and 20 January 2027 in Tirupattur, and their Thoothukudi reception on 24 January.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sowmya &amp; Suresh Kumar · Wedding Invitation">
@@ -47,39 +47,9 @@
     .border { display: block; width: 100%; height: 22px; }
     .border.bottom { transform: scaleY(-1); }
     .hero { max-width: 75rem; margin: auto; padding: clamp(2rem, 5vw, 3.25rem) 1rem; }
-    .monogram {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: .08em;
-      width: clamp(5rem, 12vw, 6.75rem);
-      aspect-ratio: 1;
-      margin: 0 auto 1.4rem;
-      border: 1px solid var(--zari);
-      border-radius: 50%;
-      background: #4a081440;
-      color: var(--zari-soft);
-      font: 400 clamp(1.65rem, 4vw, 2.35rem)/1 var(--display);
-    }
-    .monogram::before {
-      position: absolute;
-      inset: 4px;
-      border: 1px solid #d4a84575;
-      border-radius: inherit;
-      content: "";
-    }
-    .monogram::after {
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      width: .36rem;
-      height: .36rem;
-      background: var(--zari-soft);
-      content: "";
-      transform: translate(-50%, 50%) rotate(45deg);
-    }
-    .monogram .join { font: italic 400 .62em/1 Georgia, serif; transform: translateY(.07em); }
+    .kolam { display: block; width: clamp(74px, 12vw, 108px); height: auto; margin: 0 auto 1.25rem; }
+    .kolam .line { fill: none; stroke: var(--zari-soft); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .kolam .dot { fill: var(--zari); }
     .eyebrow { color: var(--zari-soft); font-size: .875rem; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
     h1 { margin: .4rem 0 .6rem; font: 400 clamp(2.45rem, 7vw, 5.8rem)/1.08 var(--display); }
     h1 span { display: inline-block; }
@@ -196,7 +166,18 @@
     <rect width="100%" height="46" fill="url(#gopuram)"/>
   </svg>
   <div class="hero">
-    <div class="monogram" aria-hidden="true"><span>S</span> <span class="join">&amp;</span> <span>S</span></div>
+    <svg class="kolam" viewBox="0 0 200 200" aria-hidden="true">
+      <path class="line" d="M100 20 C140 20 180 60 180 100 C180 140 140 180 100 180 C60 180 20 140 20 100 C20 60 60 20 100 20 Z"/>
+      <path class="line" d="M100 40 L160 100 L100 160 L40 100 Z"/>
+      <path class="line" d="M60 60 C80 40 120 40 140 60 C160 80 160 120 140 140 C120 160 80 160 60 140 C40 120 40 80 60 60 Z"/>
+      <path class="line" d="M100 70 C120 70 130 80 130 100 C130 120 120 130 100 130 C80 130 70 120 70 100 C70 80 80 70 100 70 Z"/>
+      <path class="line" d="M100 20 L100 50 M100 150 L100 180 M20 100 L50 100 M150 100 L180 100"/>
+      <g>
+        <circle class="dot" cx="60" cy="60" r="3.6"/><circle class="dot" cx="100" cy="60" r="3.6"/><circle class="dot" cx="140" cy="60" r="3.6"/>
+        <circle class="dot" cx="60" cy="100" r="3.6"/><circle class="dot" cx="100" cy="100" r="3.6"/><circle class="dot" cx="140" cy="100" r="3.6"/>
+        <circle class="dot" cx="60" cy="140" r="3.6"/><circle class="dot" cx="100" cy="140" r="3.6"/><circle class="dot" cx="140" cy="140" r="3.6"/>
+      </g>
+    </svg>
     <p class="eyebrow">Wedding Invitation</p>
     <h1><span>Sowmya</span> <span class="amp">&amp;</span> <span>Suresh Kumar</span></h1>
     <p class="names-ta" lang="ta">P. சௌம்யா &amp; M. சுரேஷ் குமார்</p>
