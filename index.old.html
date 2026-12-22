@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sowmya &amp; Suresh · Wedding Invitation</title>
+  <meta name="description" content="Join Sowmya and Suresh Kumar for their reception and wedding on 19 and 20 January 2027 in Tirupattur, and their Thoothukudi reception on 24 January.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sowmya &amp; Suresh · Wedding Invitation">
+  <meta property="og:description" content="19–20 January 2027 in Tirupattur · 24 January 2027 in Thoothukudi. Find event times, venues and directions.">
+  <meta property="og:url" content="https://sowmyasuresh.in/">
+  <meta name="theme-color" content="#4a0814">
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="./favicon.ico?v=1">
+  <link rel="canonical" href="https://sowmyasuresh.in/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta+Malar:wght@400;600&family=Noto+Serif+Tamil:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --arakku: #6b0e1e;
+      --arakku-deep: #4a0814;
+      --zari: #d4a845;
+      --zari-soft: #f5dc9a;
+      --malli: #fffdf8;
+      --ink: #2b1418;
+      --muted: #675557;
+      --rule: #e8d6b4;
+      --display: "Marcellus", Georgia, serif;
+      --tamil: "Noto Serif Tamil", Latha, serif;
+      --body: "Mukta Malar", "Noto Sans Tamil", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--malli); color: var(--ink); font: 1.0625rem/1.55 var(--body); }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #ad751f; outline-offset: 4px; }
+    :where(h1, h2, h3, p, dl, dd) { margin: 0; }
+    :lang(ta) { font-family: var(--tamil); }
+
+    .silk {
+      color: var(--malli);
+      background:
+        repeating-linear-gradient(115deg, #ffffff0b 0 1px, transparent 1px 6px),
+        radial-gradient(ellipse at top, #851a30, var(--arakku) 50%, var(--arakku-deep));
+      text-align: center;
+    }
+    .border { display: block; width: 100%; height: 22px; }
+    .border.bottom { transform: scaleY(-1); }
+    .hero { max-width: 75rem; margin: auto; padding: clamp(2rem, 5vw, 3.25rem) 1rem; }
+    .kolam { display: block; width: clamp(74px, 12vw, 108px); height: auto; margin: 0 auto 1.25rem; }
+    .kolam .line { fill: none; stroke: var(--zari-soft); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .kolam .dot { fill: var(--zari); }
+    .eyebrow { color: var(--zari-soft); font-size: .875rem; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
+    h1 { margin: .4rem 0 .6rem; font: 400 clamp(2.45rem, 7vw, 5.8rem)/1.08 var(--display); }
+    h1 span { display: inline-block; }
+    h1 .amp { color: var(--zari-soft); font-size: .72em; }
+    .names-ta { color: var(--zari-soft); font-size: clamp(.95rem, 2vw, 1.25rem); line-height: 1.7; }
+    .invite { max-width: 34rem; margin: 1.3rem auto 0; color: #fff1df; font-size: 1.1rem; }
+    .month { margin-top: 1.1rem; color: var(--zari-soft); font: 400 1.05rem/1.4 var(--display); }
+    .hero-actions, .card-actions, .share-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+    .hero-actions, .share-actions { justify-content: center; margin-top: 1.4rem; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: .45rem .95rem;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--arakku);
+      font: 600 1rem/1.25 var(--body);
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button:hover { background: #f8ebd5; }
+    .button.filled { background: var(--arakku); color: var(--malli); border-color: var(--arakku); }
+    .button.filled:hover { background: var(--arakku-deep); }
+    .hero .button { background: var(--zari-soft); color: var(--arakku-deep); border-color: var(--zari-soft); }
+    .hero .button:hover { background: #ffebba; }
+    .hero .button.secondary { background: transparent; color: var(--malli); }
+    .hero .button.secondary:hover { background: #fff2; }
+    .hero a:focus-visible { outline-color: var(--zari-soft); }
+
+    main { width: min(100% - 2rem, 73rem); margin: auto; }
+    section { padding-top: clamp(2.75rem, 7vw, 5rem); }
+    .section-heading { text-align: center; margin-bottom: 1.75rem; }
+    h2 { color: var(--arakku); font: 400 clamp(2rem, 5vw, 3rem)/1.15 var(--display); }
+    .section-heading p { margin-top: .45rem; color: var(--muted); font-size: .97rem; }
+    .events {
+      display: grid;
+      gap: 1rem;
+    }
+    .event {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: clamp(1.15rem, 2.35vw, 1.8rem);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--arakku);
+      background: #fffefa;
+      scroll-margin-top: 1rem;
+    }
+    .event:target { outline: 2px solid var(--zari); outline-offset: 3px; }
+    .event.wedding { background: #fbf3e5; border-top-color: #a27424; }
+    .event-date { color: var(--arakku); font-size: .875rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+    .event h3 { margin: .65rem 0 .25rem; color: var(--arakku); font: 400 clamp(1.65rem, 2.5vw, 2rem)/1.14 var(--display); }
+    .event .tamil { color: var(--muted); font-size: .92rem; line-height: 1.7; }
+    .event-time { margin-top: 1rem; font-size: 1.2rem; font-weight: 600; }
+    address { margin-top: .65rem; color: var(--muted); font-style: normal; }
+    address strong { display: block; color: var(--ink); font-size: 1.1rem; }
+    .program { margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--rule); font-size: .95rem; }
+    .program div { display: grid; grid-template-columns: 5.15rem 1fr; gap: .5rem; }
+    .program dt { color: var(--arakku); font-weight: 600; }
+    .card-actions { margin-top: auto; padding-top: 1.1rem; }
+
+    .families, .share { max-width: 48rem; margin: auto; text-align: center; }
+    .family-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); border-block: 1px solid var(--rule); }
+    .family-list > div { padding: 1.15rem .7rem; }
+    .family-list dt { color: var(--arakku); font: 400 1.4rem/1.25 var(--display); }
+    .family-list dd { margin-top: .45rem; color: var(--muted); }
+    .share > p { margin-top: .65rem; color: var(--muted); }
+    #share-status:empty { margin: 0; }
+    footer { margin-top: clamp(2.75rem, 7vw, 5rem); padding: 1.65rem 1rem; background: var(--arakku-deep); color: var(--malli); text-align: center; }
+    footer [lang="ta"] { color: var(--zari-soft); font-size: 1rem; }
+    footer p + p { margin-top: .35rem; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 35rem) {
+      .hero { padding-top: 1.7rem; }
+      .invite { margin-top: .9rem; }
+      .month { margin-top: .75rem; }
+    }
+    @media (min-width: 34rem) {
+      .family-list > div + div { border-left: 1px solid var(--rule); }
+    }
+    @media (min-width: 44rem) {
+      .events { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .event:last-child { grid-column: 1 / -1; }
+    }
+    @media (min-width: 64rem) {
+      .events { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .event:last-child { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+  </style>
+</head>
+<body>
+<header class="silk">
+  <svg class="border" aria-hidden="true" preserveAspectRatio="none">
+    <defs>
+      <pattern id="gopuram" width="40" height="46" patternUnits="userSpaceOnUse" patternTransform="scale(1 .48)">
+        <rect width="40" height="46" fill="#4a0814"/>
+        <rect y="0" width="40" height="4" fill="#d4a845"/>
+        <rect y="8" width="40" height="1.5" fill="#d4a845" opacity=".7"/>
+        <path d="M2 34 L20 12 L38 34 Z" fill="#d4a845"/>
+        <path d="M10 34 L20 22 L30 34 Z" fill="#4a0814"/>
+        <circle cx="20" cy="29" r="2" fill="#d4a845"/>
+        <rect y="38" width="40" height="2" fill="#d4a845"/>
+        <circle cx="0" cy="43" r="1.6" fill="#e9cf8a"/><circle cx="20" cy="43" r="1.6" fill="#e9cf8a"/><circle cx="40" cy="43" r="1.6" fill="#e9cf8a"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="46" fill="url(#gopuram)"/>
+  </svg>
+  <div class="hero">
+    <svg class="kolam" viewBox="0 0 200 200" aria-hidden="true">
+      <path class="line" d="M100 20 C140 20 180 60 180 100 C180 140 140 180 100 180 C60 180 20 140 20 100 C20 60 60 20 100 20 Z"/>
+      <path class="line" d="M100 40 L160 100 L100 160 L40 100 Z"/>
+      <path class="line" d="M60 60 C80 40 120 40 140 60 C160 80 160 120 140 140 C120 160 80 160 60 140 C40 120 40 80 60 60 Z"/>
+      <path class="line" d="M100 70 C120 70 130 80 130 100 C130 120 120 130 100 130 C80 130 70 120 70 100 C70 80 80 70 100 70 Z"/>
+      <path class="line" d="M100 20 L100 50 M100 150 L100 180 M20 100 L50 100 M150 100 L180 100"/>
+      <g>
+        <circle class="dot" cx="60" cy="60" r="3.6"/><circle class="dot" cx="100" cy="60" r="3.6"/><circle class="dot" cx="140" cy="60" r="3.6"/>
+        <circle class="dot" cx="60" cy="100" r="3.6"/><circle class="dot" cx="100" cy="100" r="3.6"/><circle class="dot" cx="140" cy="100" r="3.6"/>
+        <circle class="dot" cx="60" cy="140" r="3.6"/><circle class="dot" cx="100" cy="140" r="3.6"/><circle class="dot" cx="140" cy="140" r="3.6"/>
+      </g>
+    </svg>
+    <p class="eyebrow">Wedding Invitation</p>
+    <h1><span>Sowmya</span> <span class="amp">&amp;</span> <span>Suresh Kumar</span></h1>
+    <p class="names-ta" lang="ta">P. சௌம்யா &amp; M. சுரேஷ் குமார்</p>
+    <p class="invite">Together with our families, we invite you to celebrate our wedding and receptions.</p>
+    <p class="month">January 2027 · Tirupattur &amp; Thoothukudi</p>
+    <nav class="hero-actions" aria-label="Invitation">
+      <a class="button" href="#celebrations">View celebrations</a>
+      <a class="button secondary" href="#share">Share invitation</a>
+    </nav>
+  </div>
+  <svg class="border bottom" aria-hidden="true" preserveAspectRatio="none">
+    <rect width="100%" height="46" fill="url(#gopuram)"/>
+  </svg>
+</header>
+
+<main>
+  <section id="celebrations" aria-labelledby="celebrations-heading">
+    <div class="section-heading">
+      <h2 id="celebrations-heading">The celebrations</h2>
+      <p lang="ta">திருமண நிகழ்ச்சிகள்</p>
+    </div>
+
+    <div class="events">
+      <article class="event" id="tirupattur-reception" aria-labelledby="tirupattur-heading">
+        <p class="event-date">Tuesday, 19 January 2027</p>
+        <h3 id="tirupattur-heading">Tirupattur Reception</h3>
+        <p class="tamil" lang="ta">திருமண வரவேற்பு · திருப்பத்தூர்</p>
+        <p class="event-time"><time datetime="2027-01-19T18:30:00+05:30">6:30 pm</time> onwards</p>
+        <address><strong>Nandhini Mahal</strong><span>Palnankuppam X-Road, Tirupattur–Vaniyambadi Main Road, Tirupattur District</span></address>
+        <dl class="program">
+          <div><dt>7:00 pm</dt><dd>Welcome of the couple</dd></div>
+          <div><dt>7:30 pm</dt><dd>Reception programme</dd></div>
+          <div><dt>8:00 pm</dt><dd>Dinner</dd></div>
+        </dl>
+        <div class="card-actions">
+          <a class="button filled" href="https://maps.app.goo.gl/kmVVMtR1D1jm7Hrn9" target="_blank" rel="noopener" aria-label="Directions to the Tirupattur reception">Directions</a>
+          <button class="button calendar" type="button" aria-label="Add Tirupattur reception to calendar" hidden>Add to calendar</button>
+        </div>
+      </article>
+
+      <article class="event wedding" id="wedding" aria-labelledby="wedding-heading">
+        <p class="event-date">Wednesday, 20 January 2027</p>
+        <h3 id="wedding-heading">Wedding Ceremony</h3>
+        <p class="tamil" lang="ta">திருமணம் · சுபமுகூர்த்தம்</p>
+        <p class="event-time"><time datetime="2027-01-20T06:00:00+05:30">6:00 am</time> to <time datetime="2027-01-20T07:30:00+05:30">7:30 am</time></p>
+        <address><strong>Nandhini Mahal</strong><span>Palnankuppam X-Road, Tirupattur–Vaniyambadi Main Road, Tirupattur District</span></address>
+        <div class="card-actions">
+          <a class="button filled" href="https://maps.app.goo.gl/kmVVMtR1D1jm7Hrn9" target="_blank" rel="noopener" aria-label="Directions to the wedding">Directions</a>
+          <button class="button calendar" type="button" aria-label="Add wedding to calendar" hidden>Add to calendar</button>
+        </div>
+      </article>
+
+      <article class="event" id="thoothukudi-reception" aria-labelledby="thoothukudi-heading">
+        <p class="event-date">Sunday, 24 January 2027</p>
+        <h3 id="thoothukudi-heading">Thoothukudi Reception</h3>
+        <p class="tamil" lang="ta">மணமகன் இல்ல வரவேற்பு · தூத்துக்குடி</p>
+        <p class="event-time"><time datetime="2027-01-24T10:30:00+05:30">10:30 am</time> to <time datetime="2027-01-24T14:30:00+05:30">2:30 pm</time></p>
+        <address><strong>Andrews Mahal</strong><span>Thalamuthu Nagar, Thoothukudi, Tamil Nadu</span></address>
+        <div class="card-actions">
+          <a class="button filled" href="https://maps.app.goo.gl/aRiFmqj2Pbpz66z96" target="_blank" rel="noopener" aria-label="Directions to the Thoothukudi reception">Directions</a>
+          <button class="button calendar" type="button" aria-label="Add Thoothukudi reception to calendar" hidden>Add to calendar</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="families" aria-labelledby="families-heading">
+    <div class="section-heading">
+      <h2 id="families-heading">Together with our families</h2>
+    </div>
+    <dl class="family-list">
+      <div>
+        <dt>P. Sowmya</dt>
+        <dd><i>D/O Mr. Prabhakaran &amp; Mrs. Kavitha</i></dd>
+      </div>
+      <div>
+        <dt>M. Suresh Kumar</dt>
+        <dd><i>S/O Mr. Marimuthu &amp; Mrs. Ponnumuniyammal</i></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="share" id="share" aria-labelledby="share-heading">
+    <h2 id="share-heading">Share the invitation</h2>
+    <div class="share-actions">
+      <a class="button filled" id="whatsapp" href="https://wa.me/?text=You%27re%20invited%20to%20the%20wedding%20celebrations%20of%20Sowmya%20and%20Suresh%20Kumar.%20https%3A%2F%2Fsowmyasuresh.in%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
+      <button class="button" id="copy-link" type="button" hidden>Copy link</button>
+    </div>
+    <p id="share-status" role="status"></p>
+  </section>
+</main>
+
+<footer>
+  <p lang="ta">தங்கள் வரவை அன்புடன் எதிர்பார்க்கிறோம்</p>
+  <p>We look forward to celebrating with you.</p>
+</footer>
+
+<script>
+  const invitation = location.protocol === 'https:'
+    ? location.origin + location.pathname
+    : document.querySelector('link[rel="canonical"]').href;
+  const shareMessage = "You're invited to the wedding celebrations of Sowmya and Suresh Kumar.\n" + invitation;
+  document.querySelector('#whatsapp').href = 'https://wa.me/?text=' + encodeURIComponent(shareMessage);
+  const copyButton = document.querySelector('#copy-link');
+  if (navigator.clipboard?.writeText) {
+    copyButton.hidden = false;
+    copyButton.addEventListener('click', async () => {
+      const status = document.querySelector('#share-status');
+      try {
+        await navigator.clipboard.writeText(invitation);
+        status.textContent = 'Invitation link copied.';
+      } catch {
+        status.textContent = 'Invitation link: ' + invitation;
+      }
+    });
+  }
+
+  function calendarTimestamp(date) {
+    return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+  }
+
+  function calendarText(value) {
+    return value.replace(/[\\,;]/g, '\\$&');
+  }
+
+  for (const event of document.querySelectorAll('.event')) {
+    const calendar = event.querySelector('.calendar');
+    calendar.hidden = false;
+    calendar.addEventListener('click', () => {
+      const [start, end] = Array.from(event.querySelectorAll('time'), (time) => new Date(time.dateTime));
+      const name = event.querySelector('h3').textContent;
+      const [venue, address] = event.querySelector('address').children;
+      const place = venue.textContent + ', ' + address.textContent.replace('–', '-');
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//sowmyasuresh.in//Wedding invitation//EN',
+        'BEGIN:VEVENT',
+        'UID:' + event.id + '-2027@sowmyasuresh.in',
+        'DTSTAMP:' + calendarTimestamp(new Date()),
+        'DTSTART:' + calendarTimestamp(start),
+        ...(end ? ['DTEND:' + calendarTimestamp(end)] : []),
+        'SUMMARY:' + name + ' of Sowmya & Suresh Kumar',
+        'LOCATION:' + calendarText(place),
+        'DESCRIPTION:' + invitation + '#' + event.id,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ];
+      const content = lines.map((line) => line.replace(/(.{74})(?=.)/g, '$1\r\n ')).join('\r\n') + '\r\n';
+      const file = new Blob([content], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(file);
+      const download = document.createElement('a');
+      download.href = url;
+      download.download = event.id + '.ics';
+      document.body.append(download);
+      download.click();
+      download.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  }
+</script>
+</body>
+</html>
